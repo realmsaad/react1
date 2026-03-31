@@ -1,0 +1,124 @@
+export default function PeriodicTable() {
+  return (
+    <>
+    <h1>Assignment 9</h1>
+      <h2>Periodic Table</h2>
+
+      <table border="2">
+        <tbody>
+          <tr>
+            <td>H</td>
+            <td colSpan="16"></td>
+            <td>He</td>
+          </tr>
+
+          <tr>
+            <td>Li</td>
+            <td>Be</td>
+            <td colSpan="10"></td>
+            <td>B</td>
+            <td>C</td>
+            <td>N</td>
+            <td>O</td>
+            <td>F</td>
+            <td>Ne</td>
+          </tr>
+
+          <tr>
+            <td>Na</td>
+            <td>Mg</td>
+            <td colSpan="10"></td>
+            <td>Al</td>
+            <td>Si</td>
+            <td>P</td>
+            <td>S</td>
+            <td>Cl</td>
+            <td>Ar</td>
+          </tr>
+
+          <tr>
+            <td>K</td>
+            <td>Ca</td>
+            <td>Sc</td>
+            <td>Ti</td>
+            <td>V</td>
+            <td>Cr</td>
+            <td>Mn</td>
+            <td>Fe</td>
+            <td>Co</td>
+            <td>Ni</td>
+            <td>Cu</td>
+            <td>Zn</td>
+            <td>Ga</td>
+            <td>Ge</td>
+            <td>As</td>
+            <td>Se</td>
+            <td>Br</td>
+            <td>Kr</td>
+          </tr>
+
+          <tr>
+            <td>Rb</td>
+            <td>Sr</td>
+            <td>Y</td>
+            <td>Zr</td>
+            <td>Nb</td>
+            <td>Mo</td>
+            <td>Tc</td>
+            <td>Ru</td>
+            <td>Rh</td>
+            <td>Pd</td>
+            <td>Ag</td>
+            <td>Cd</td>
+            <td>In</td>
+            <td>Sn</td>
+            <td>Sb</td>
+            <td>Te</td>
+            <td>I</td>
+            <td>Xe</td>
+          </tr>
+
+          <tr>
+            <td colSpan="2"></td>
+            <td>La</td>
+            <td>Ce</td>
+            <td>Pr</td>
+            <td>Nd</td>
+            <td>Pm</td>
+            <td>Sm</td>
+            <td>Eu</td>
+            <td>Gd</td>
+            <td>Tb</td>
+            <td>Dy</td>
+            <td>Ho</td>
+            <td>Er</td>
+            <td>Tm</td>
+            <td>Yb</td>
+            <td>Lu</td>
+            <td></td>
+          </tr>
+
+          <tr>
+            <td colSpan="2"></td>
+            <td>Ac</td>
+            <td>Th</td>
+            <td>Pa</td>
+            <td>U</td>
+            <td>Np</td>
+            <td>Pu</td>
+            <td>Am</td>
+            <td>Cm</td>
+            <td>Bk</td>
+            <td>Cf</td>
+            <td>Es</td>
+            <td>Fm</td>
+            <td>Md</td>
+            <td>No</td>
+            <td>Lr</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </>
+  );
+}
